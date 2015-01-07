@@ -1,3 +1,3 @@
 # Contents
 
-- [Third Party Handlers](#third-party-handlers)
+- [Third Party Handlers](Third-Party-Packages)
