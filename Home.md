@@ -1,1 +1,3 @@
-Welcome to the monolog wiki!
+# Contents
+
+- [Third Party Handlers](#third-party-handlers)
