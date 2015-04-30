@@ -6,6 +6,7 @@ This page lists third party packages implementing useful Monolog handlers, forma
 - [logentries/logentries-monolog-handler](https://github.com/logentries/logentries-monolog-handler) sends log records to a [logentries.com](https://logentries.com/) account.
 - [meadsteve/MonoSnag](https://github.com/meadsteve/MonoSnag) Sends log records to a [bugsnag](https://bugsnag.com/) account.
 - [bartlett/monolog-callbackfilterhandler](https://github.com/llaville/monolog-callbackfilterhandler) handler wrapper that filters records based on a list of callback functions.
+- [waza-ari/monolog-mysql](https://github.com/waza-ari/monolog-mysql) allows to store log messages in a MySQL Table
 
 # Formatters
 
