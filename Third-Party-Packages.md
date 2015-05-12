@@ -7,6 +7,7 @@ This page lists third party packages implementing useful Monolog handlers, forma
 - [meadsteve/MonoSnag](https://github.com/meadsteve/MonoSnag) Sends log records to a [bugsnag](https://bugsnag.com/) account.
 - [bartlett/monolog-callbackfilterhandler](https://github.com/llaville/monolog-callbackfilterhandler) handler wrapper that filters records based on a list of callback functions.
 - [waza-ari/monolog-mysql](https://github.com/waza-ari/monolog-mysql) allows to store log messages in a MySQL Table
+- [bartlett/monolog-growlhandler](https://github.com/llaville/monolog-growlhandler) handler that send notifications to Growl on Mac OS X and Windows
 
 # Formatters
 
