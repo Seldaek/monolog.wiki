@@ -17,3 +17,7 @@ This page lists third party packages implementing useful Monolog handlers, forma
 
 # Processors
 
+
+# Others
+
+- [**theorchard/monolog-cascade**](https://github.com/theorchard/monolog-cascade) lets you easily configure complex monolog handler sets using PHP arrays, yaml or json configs.
