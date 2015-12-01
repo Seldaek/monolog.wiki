@@ -22,3 +22,5 @@ This page lists third party packages implementing useful Monolog handlers, forma
 # Others
 
 - [**theorchard/monolog-cascade**](https://github.com/theorchard/monolog-cascade) lets you easily configure complex monolog handler sets using PHP arrays, yaml or json configs.
+
+- [**bitrix-expert/monolog-adapter**](https://github.com/bitrix-expert/monolog-adapter) handler and formatter for Bitrix CMS.
