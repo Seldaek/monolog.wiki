@@ -12,6 +12,7 @@ This page lists third party packages implementing useful Monolog handlers, forma
 - [**do3meli/monolog-cassandra**](https://github.com/do3meli/monolog-cassandra) Cassandra database handler based on the [DataStax PHP-Driver](https://github.com/datastax/php-driver) 
 - [**understand/understand-monolog**](https://github.com/understand/understand-monolog) sends log records to the [Understand.io](http://www.understand.io/).
 - [**bradmkjr/monolog-wordpress**](https://github.com/bradmkjr/monolog-wordpress) allows to easily store log messages using WordPress $wpdb connection.
+- [**websoftwares/monolog-zmq-handler**](https://github.com/websoftwares/MonologZMQHandler) Sends your logs over a ZeroMQ (ØMQ) socket.
 
 # Formatters
 
