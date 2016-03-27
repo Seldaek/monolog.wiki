@@ -2,7 +2,7 @@ This page lists third party packages implementing useful Monolog handlers, forma
 
 # Handlers
 
-- [**tylercd100/monolog-plivo**](https://github.com/tylercd100/monolog-plivo) sends log records through SMS message service
+- [**tylercd100/monolog-plivo**](https://github.com/tylercd100/monolog-plivo) sends log records to Plivo API (a SMS message service)
 - [**nackjicholson/monolog-gitter-im**](https://github.com/nackjicholson/monolog-gitter-im) sends log records to the [gitter.im](https://gitter.im/) API.
 - [**logentries/logentries-monolog-handler**](https://github.com/logentries/logentries-monolog-handler) sends log records to a [logentries.com](https://logentries.com/) account.
 - [**mead-steve/mono-snag**](https://github.com/meadsteve/MonoSnag) sends log records to a [bugsnag](https://bugsnag.com/) account.
