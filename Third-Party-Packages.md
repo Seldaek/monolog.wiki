@@ -26,6 +26,7 @@ This page lists third party packages implementing useful Monolog handlers, forma
 
 # Processors
 
+- [**glopgar/monolog-timer-processor**](https://github.com/glopgar/monolog-timer-processor) allows to time fragments of code by adding timer info to the message contexts.
 
 # Others
 
