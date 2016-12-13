@@ -18,7 +18,7 @@ This page lists third party packages implementing useful Monolog handlers, forma
 - [**spazzmarticus/monolog-batchstreamhandler**](https://github.com/SpazzMarticus/monolog-batchstreamhandler) pushes a batch of records to a stream **at once**. Also allows enveloping them with head and foot lines.
 - [**femtopixel/monolog-csvhandler**](https://github.com/femtopixel/monolog-csvhandler) sends your logs to CSV files.
 - [**merorafael/telegram-handler**](https://github.com/merorafael/telegram-handler) sends log records to Telegram chats
-- [**ide2/TelegramHandler**](https://github.com/ide2/TelegramHandler) sends log records to Telegram chats
+- [**ide2/telegram-handler**](https://github.com/ide2/TelegramHandler) sends log records to Telegram chats
 
 # Formatters
 
