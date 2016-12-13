@@ -19,6 +19,7 @@ This page lists third party packages implementing useful Monolog handlers, forma
 - [**femtopixel/monolog-csvhandler**](https://github.com/femtopixel/monolog-csvhandler) sends your logs to CSV files.
 - [**merorafael/telegram-handler**](https://github.com/merorafael/telegram-handler) sends log records to Telegram chats
 - [**ide2/telegram-handler**](https://github.com/ide2/TelegramHandler) sends log records to Telegram chats
+- [**kozlice/monolog-kafka**](https://github.com/kozlice/monolog-kafka) sends log records to Apache Kafka
 
 # Formatters
 
