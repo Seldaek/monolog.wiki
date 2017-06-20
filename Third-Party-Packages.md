@@ -44,3 +44,4 @@ https://github.com/tatocaster/monolog-json-unicode-pretty-formatter) formats the
 - [**theorchard/monolog-cascade**](https://github.com/theorchard/monolog-cascade) lets you easily configure complex monolog handler sets using PHP arrays, yaml or json configs.
 - [**bitrix-expert/monolog-adapter**](https://github.com/bitrix-expert/monolog-adapter) handler and formatter for Bitrix CMS.
 - [**inpsyde/Wonolog**](https://github.com/inpsyde/Wonolog) Monolog-based logging package for WordPress.
+- [nikolaposa/monolog-factory](https://github.com/nikolaposa/monolog-factory) - Factories that facilitate creation of Monolog logger objects. Suitable for using Monolog with container-interop.
