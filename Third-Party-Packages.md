@@ -46,3 +46,4 @@ https://github.com/tatocaster/monolog-json-unicode-pretty-formatter) formats the
 - [**bitrix-expert/monolog-adapter**](https://github.com/bitrix-expert/monolog-adapter) handler and formatter for Bitrix CMS.
 - [**inpsyde/Wonolog**](https://github.com/inpsyde/Wonolog) Monolog-based logging package for WordPress.
 - [**nikolaposa/monolog-factory**](https://github.com/nikolaposa/monolog-factory) - Factories that facilitate creation of Monolog logger objects. Suitable for using Monolog with container-interop.
+- [**wshafer/psr11-monolog**](https://packagist.org/packages/wshafer/psr11-monolog) - PSR-11 factories for Monolog with support for channels.   Works with most PSR-11 container services.  Zend Expressive, Zend Framework, Slim supported.
