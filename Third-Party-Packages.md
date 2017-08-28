@@ -39,6 +39,7 @@ https://github.com/tatocaster/monolog-json-unicode-pretty-formatter) formats the
 # Processors
 
 - [**glopgar/monolog-timer-processor**](https://github.com/glopgar/monolog-timer-processor) allows to time fragments of code by adding timer info to the message contexts.
+- [**jk/monolog-request-header-processor**](https://github.com/jk/monolog-request-header-processor) injects HTTP request headers into the log
 
 # Others
 
