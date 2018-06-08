@@ -1,6 +1,7 @@
 This page lists third party packages implementing useful Monolog handlers, formatters or processors.
 
 # Handlers
+- [**inpsyde/logzio-monolog**](https://github.com/inpsyde/logzio-monolog) sends log records to [logz.io](https://logz.io/)
 - [**tylercd100/monolog-sms**](https://github.com/tylercd100/monolog-sms) sends log records to SMS messaging services such as Plivo, Clickatell and Twilio
 - [**nackjicholson/monolog-gitter-im**](https://github.com/nackjicholson/monolog-gitter-im) sends log records to the [gitter.im](https://gitter.im/) API.
 - [**logentries/logentries-monolog-handler**](https://github.com/logentries/logentries-monolog-handler) sends log records to a [logentries.com](https://logentries.com/) account.
