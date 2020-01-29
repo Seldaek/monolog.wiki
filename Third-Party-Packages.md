@@ -35,6 +35,9 @@ This page lists third party packages implementing useful Monolog handlers, forma
 - [**gmponos/monolog-slack**](https://github.com/gmponos/monolog-slack): A package for sending logs to Slack channels using webhooks.
 - [**fluchi/mailgun-handler**](https://github.com/fluchi/mailgun-handler): A Monolog handler that emails using Mailgun API
 - [**bgalati/monolog-sentry-handler**](https://github.com/B-Galati/monolog-sentry-handler): A Monolog handler for Sentry PHP SDK v2 with breadcrumbs support.
+- [**netflie
+/
+monolog-stackdriver-handler**](https://github.com/netflie/monolog-stackdriver-handler): A Monolog handler for Google Stackdriver Logging service with batching option.
 
 # Formatters
 
