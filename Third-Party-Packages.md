@@ -39,6 +39,7 @@ This page lists third party packages implementing useful Monolog handlers, forma
 /
 monolog-stackdriver-handler**](https://github.com/netflie/monolog-stackdriver-handler): A Monolog handler for Google Stackdriver Logging service with batching option.
 - [**cmdisp/monolog-microsoft-teams**](https://github.com/cmdisp/monolog-microsoft-teams): A Monolog handler for sending logs to a Microsoft Teams webhook.
+- [**itspire/monolog-loki**](https://github.com/itspire/monolog-loki): A Monolog handler for sending logs to Grafana Loki Instance.
 
 # Formatters
 
