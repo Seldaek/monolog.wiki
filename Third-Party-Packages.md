@@ -45,6 +45,7 @@ monolog-stackdriver-handler**](https://github.com/netflie/monolog-stackdriver-ha
 - [**itspire/monolog-loki**](https://github.com/itspire/monolog-loki): A Monolog handler for sending logs to Grafana Loki Instance.
 - [**stanxdev/monolog-xmpp**](https://github.com/stanxdev/monolog-xmpp): Handler for sending logs via XMPP protocol (Jabber)
 - [**logtail/monolog-logtail**](https://github.com/logtail/monolog-logtail): sends log records to [logtail.com](https://logtail.com).
+- [**exileed/rocketchat-monolog**](https://github.com/exileed/rocketchat-monolog/): Handler for sending logs via RocketChat
 
 # Formatters
 
