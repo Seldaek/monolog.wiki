@@ -47,6 +47,7 @@ monolog-stackdriver-handler**](https://github.com/netflie/monolog-stackdriver-ha
 - [**stanxdev/monolog-xmpp**](https://github.com/stanxdev/monolog-xmpp): Handler for sending logs via XMPP protocol (Jabber)
 - [**logtail/monolog-logtail**](https://github.com/logtail/monolog-logtail): sends log records to [logtail.com](https://logtail.com).
 - [**exileed/rocketchat-monolog**](https://github.com/exileed/rocketchat-monolog/): Handler for sending logs via RocketChat
+- [**geangontijo/monolog-opensearch-handler**](https://github.com/geangontijo/monolog-opensearch-handler) A handler that send logs to opensearch
 
 # Formatters
 
