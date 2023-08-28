@@ -48,6 +48,7 @@ monolog-stackdriver-handler**](https://github.com/netflie/monolog-stackdriver-ha
 - [**logtail/monolog-logtail**](https://github.com/logtail/monolog-logtail): sends log records to [logtail.com](https://logtail.com).
 - [**exileed/rocketchat-monolog**](https://github.com/exileed/rocketchat-monolog/): Handler for sending logs via RocketChat
 - [**geangontijo/monolog-opensearch-handler**](https://github.com/geangontijo/monolog-opensearch-handler) A handler that send logs to opensearch
+- [**open-telemetry/opentelemetry-logger-monolog**](https://github.com/open-telemetry/opentelemetry-php-contrib/tree/main/src/Logs/Monolog) A handler that send logs to OpenTelemetry
 
 # Formatters
 
