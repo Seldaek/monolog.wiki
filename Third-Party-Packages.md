@@ -49,6 +49,7 @@ monolog-stackdriver-handler**](https://github.com/netflie/monolog-stackdriver-ha
 - [**exileed/rocketchat-monolog**](https://github.com/exileed/rocketchat-monolog/): Handler for sending logs via RocketChat
 - [**geangontijo/monolog-opensearch-handler**](https://github.com/geangontijo/monolog-opensearch-handler) A handler that send logs to opensearch
 - [**open-telemetry/opentelemetry-logger-monolog**](https://github.com/open-telemetry/opentelemetry-php-contrib/tree/main/src/Logs/Monolog) A handler that send logs to OpenTelemetry
+- [**noxdk/monolog-journal-handler**](https://github.com/noxdk/monolog-journal-handler) A handler that send logs to the systemd journal
 
 # Formatters
 
