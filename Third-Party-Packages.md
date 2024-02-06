@@ -50,6 +50,7 @@ monolog-stackdriver-handler**](https://github.com/netflie/monolog-stackdriver-ha
 - [**geangontijo/monolog-opensearch-handler**](https://github.com/geangontijo/monolog-opensearch-handler) A handler that send logs to opensearch
 - [**open-telemetry/opentelemetry-logger-monolog**](https://github.com/open-telemetry/opentelemetry-php-contrib/tree/main/src/Logs/Monolog) A handler that send logs to OpenTelemetry
 - [**noxdk/monolog-journal-handler**](https://github.com/noxdk/monolog-journal-handler) A handler that send logs to the systemd journal
+- [**streply/streply-monolog**](https://github.com/streply/streply-monolog) A Monolog handler for Streply PHP SDK
 
 # Formatters
 
