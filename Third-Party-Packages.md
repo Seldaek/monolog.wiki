@@ -74,6 +74,7 @@ https://github.com/tatocaster/monolog-json-unicode-pretty-formatter) formats the
 - [**egeniq/monolog-gdpr**](https://github.com/egeniq/monolog-gdpr) will help in relation to the security requirements under GDPR. These processors will replace data with their SHA-1 equivalent, allowing you still to search logs
 
 # Others
+- [**staabm/phpstan-psr3**](https://github.com/staabm/phpstan-psr3) PHPStan extension for logging related warnings
 - [**drupal/monolog**](https://www.drupal.org/project/monolog) Drupal logging adapter
 - [**theorchard/monolog-cascade**](https://github.com/theorchard/monolog-cascade) lets you easily configure complex monolog handler sets using PHP arrays, yaml or json configs.
 - [**bitrix-expert/monolog-adapter**](https://github.com/bitrix-expert/monolog-adapter) handler and formatter for Bitrix CMS.
